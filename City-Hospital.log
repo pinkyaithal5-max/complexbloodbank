@@ -1,0 +1,11 @@
+[13:43:19.063] [City-Hospital] [L=0   ] CRISTIAN: RTT=3.4ms, my clock was off by +6.999s -> corrected
+[13:43:19.086] [City-Hospital] [L=0   ] -> bank-1.request_blood('A+', 2, '1da04b90e0')
+[13:43:19.202] [City-Hospital] [L=102 ] GRANTED 2 x A+ (tx 1-a527fa03, via bank-1)
+[13:43:20.267] [City-Hospital] [L=102 ] -> bank-1.request_blood('O-', 1, '9dac54a66b')
+[13:43:20.406] [City-Hospital] [L=119 ] GRANTED 1 x O- (tx 1-ab2537c5, via bank-1)
+[13:43:20.579] [City-Hospital] [L=119 ] -> bank-1.request_blood('B+', 1, '9b9c5d33f5')
+[13:43:20.643] [City-Hospital] [L=134 ] DENIED  1 x B+: transaction aborted: injected fault at bank-2
+[13:43:34.308] [City-Hospital] [L=134 ] -> bank-1.request_blood('O+', 1, '69a7f28c98')
+[13:43:36.464] [City-Hospital] [L=198 ] GRANTED 1 x O+ (tx 1-2571d4d0, via bank-1)
+[13:43:52.720] [City-Hospital] [L=198 ] -> bank-2.request_blood('A-', 1, 'ecd3a9b30b')
+[13:43:54.856] [City-Hospital] [L=245 ] GRANTED 1 x A- (tx 2-e7cf2333, via bank-2)

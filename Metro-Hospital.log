@@ -1,0 +1,9 @@
+[13:43:19.065] [Metro-Hospital] [L=0   ] CRISTIAN: RTT=2.1ms, my clock was off by -5.001s -> corrected
+[13:43:20.268] [Metro-Hospital] [L=0   ] -> bank-2.request_blood('O-', 1, 'fbb99e89f0')
+[13:43:20.454] [Metro-Hospital] [L=123 ] DENIED  1 x O-: transaction aborted: insufficient stock at bank-2 (0 x O- available); insufficient stock at bank-1 (0 x O- available); insufficient stock at bank-3 (0 x O- available)
+[13:43:21.722] [Metro-Hospital] [L=123 ] -> bank-3.donate('O-', 5)
+[13:43:21.805] [Metro-Hospital] [L=149 ] DONATION accepted
+[13:43:36.509] [Metro-Hospital] [L=149 ] -> bank-2.request_blood('AB+', 1, 'f72490f978')
+[13:43:40.706] [Metro-Hospital] [L=211 ] GRANTED 1 x AB+ (tx 2-1d9f4187, via bank-2)
+[13:43:46.865] [Metro-Hospital] [L=211 ] -> bank-2.request_blood('AB+', 1, '045710a8ec')
+[13:43:46.879] [Metro-Hospital] [L=217 ] DENIED  1 x AB+: no quorum (1/3 banks alive) - refusing to avoid inconsistency

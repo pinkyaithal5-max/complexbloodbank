@@ -1,0 +1,7 @@
+BLOOD TRANSFER RECEIPT
+Transaction : 1-ab2537c5
+Hospital    : City-Hospital
+Blood       : 1 x O-
+Coordinator : bank-1
+Time (sync) : 2026-12-03 13:43:21
+Lamport ts  : 114

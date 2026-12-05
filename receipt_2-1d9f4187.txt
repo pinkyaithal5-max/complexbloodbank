@@ -1,0 +1,7 @@
+BLOOD TRANSFER RECEIPT
+Transaction : 2-1d9f4187
+Hospital    : Metro-Hospital
+Blood       : 1 x AB+
+Coordinator : bank-2
+Time (sync) : 2026-12-03 13:43:39
+Lamport ts  : 204

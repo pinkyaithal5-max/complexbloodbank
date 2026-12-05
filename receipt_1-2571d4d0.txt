@@ -1,0 +1,7 @@
+BLOOD TRANSFER RECEIPT
+Transaction : 1-2571d4d0
+Hospital    : City-Hospital
+Blood       : 1 x O+
+Coordinator : bank-1
+Time (sync) : 2026-12-03 13:43:37
+Lamport ts  : 193

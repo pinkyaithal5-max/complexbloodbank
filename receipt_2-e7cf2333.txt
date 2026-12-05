@@ -1,0 +1,7 @@
+BLOOD TRANSFER RECEIPT
+Transaction : 2-e7cf2333
+Hospital    : City-Hospital
+Blood       : 1 x A-
+Coordinator : bank-2
+Time (sync) : 2026-12-03 13:43:55
+Lamport ts  : 240

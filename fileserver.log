@@ -1,0 +1,16 @@
+[13:43:06.500] [fileserver] [L=0   ] File server up on http://127.0.0.1:9001
+[13:43:19.124] [fileserver] [L=98  ] 2PC PREPARE 1-a527fa03: voting YES (receipt receipt_1-a527fa03.txt staged)
+[13:43:19.153] [fileserver] [L=100 ] 2PC COMMIT 1-a527fa03: receipt receipt_1-a527fa03.txt written
+[13:43:20.328] [fileserver] [L=115 ] 2PC PREPARE 1-ab2537c5: voting YES (receipt receipt_1-ab2537c5.txt staged)
+[13:43:20.370] [fileserver] [L=117 ] 2PC COMMIT 1-ab2537c5: receipt receipt_1-ab2537c5.txt written
+[13:43:20.427] [fileserver] [L=119 ] 2PC PREPARE 2-b5c0b1d2: voting YES (receipt receipt_2-b5c0b1d2.txt staged)
+[13:43:20.452] [fileserver] [L=121 ] 2PC ABORT 2-b5c0b1d2: staged receipt discarded
+[13:43:20.625] [fileserver] [L=130 ] 2PC PREPARE 1-cf7d4a9c: voting YES (receipt receipt_1-cf7d4a9c.txt staged)
+[13:43:20.635] [fileserver] [L=132 ] 2PC ABORT 1-cf7d4a9c: staged receipt discarded
+[13:43:36.393] [fileserver] [L=194 ] 2PC PREPARE 1-2571d4d0: voting YES (receipt receipt_1-2571d4d0.txt staged)
+[13:43:36.428] [fileserver] [L=196 ] 2PC COMMIT 1-2571d4d0: receipt receipt_1-2571d4d0.txt written
+[13:43:38.611] [fileserver] [L=205 ] 2PC PREPARE 2-1d9f4187: voting YES (receipt receipt_2-1d9f4187.txt staged)
+[13:43:38.643] [fileserver] [L=207 ] 2PC COMMIT 2-1d9f4187: receipt receipt_2-1d9f4187.txt written
+[13:43:54.807] [fileserver] [L=241 ] 2PC PREPARE 2-e7cf2333: voting YES (receipt receipt_2-e7cf2333.txt staged)
+[13:43:54.842] [fileserver] [L=243 ] 2PC COMMIT 2-e7cf2333: receipt receipt_2-e7cf2333.txt written
+[13:45:56.922] [fileserver] [L=0   ] File server up on http://127.0.0.1:9001

@@ -1,0 +1,7 @@
+BLOOD TRANSFER RECEIPT
+Transaction : 1-a527fa03
+Hospital    : City-Hospital
+Blood       : 2 x A+
+Coordinator : bank-1
+Time (sync) : 2026-12-03 13:43:20
+Lamport ts  : 97

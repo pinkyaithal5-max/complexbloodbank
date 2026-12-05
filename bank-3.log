@@ -1,0 +1,125 @@
+[13:43:12.584] [bank-3    ] [L=0   ] up on http://127.0.0.1:9103 (simulated clock error +2.00s), registered with name service
+[13:43:12.661] [bank-3    ] [L=6   ] BULLY: starting election
+[13:43:12.662] [bank-3    ] [L=6   ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:43:18.700] [bank-3    ] [L=66  ] BERKELEY: offsets vs leader: bank-1=+2.011s, bank-2=-4.992s, bank-3=+0.000s  -> avg -0.994s
+[13:43:17.712] [bank-3    ] [L=67  ] BERKELEY: clock adjusted by -0.994s
+[13:43:20.132] [bank-3    ] [L=99  ] 2PC PREPARE 1-a527fa03: voting YES (2 x A+ reserved, WAL forced)
+[13:43:20.148] [bank-3    ] [L=100 ] 2PC COMMIT 1-a527fa03: applied; inventory now O-=1 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:21.314] [bank-3    ] [L=116 ] 2PC PREPARE 1-ab2537c5: voting YES (1 x O- reserved, WAL forced)
+[13:43:21.351] [bank-3    ] [L=117 ] 2PC COMMIT 1-ab2537c5: applied; inventory now O-=0 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:21.441] [bank-3    ] [L=119 ] 2PC PREPARE 2-b5c0b1d2: voting NO (only 0 x O- available)
+[13:43:21.454] [bank-3    ] [L=121 ] 2PC ABORT 2-b5c0b1d2: reservation released
+[13:43:21.629] [bank-3    ] [L=131 ] 2PC PREPARE 1-cf7d4a9c: voting YES (1 x B+ reserved, WAL forced)
+[13:43:21.643] [bank-3    ] [L=132 ] 2PC ABORT 1-cf7d4a9c: reservation released
+[13:43:22.744] [bank-3    ] [L=143 ] CONSENSUS [3-44335488] leader PROPOSES donation 5 x O- from Metro-Hospital
+[13:43:22.764] [bank-3    ] [L=145 ] CONSENSUS [3-44335488] votes: 3/3 accepted (majority = 2)
+[13:43:22.809] [bank-3    ] [L=147 ] CONSENSUS [3-44335488] DECIDED and replicated; inventory now O-=5 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:57.042] [bank-3    ] [L=0   ] RECOVERY: replayed 9 WAL records -> 3 committed txs, 0 in-doubt
+[13:43:57.049] [bank-3    ] [L=0   ] up on http://127.0.0.1:9103 (simulated clock error +2.00s), registered with name service
+[13:43:57.090] [bank-3    ] [L=240 ] REPLICATION: caught up 3 missed committed op(s) from peers
+[13:43:57.091] [bank-3    ] [L=240 ] BULLY: starting election
+[13:43:57.092] [bank-3    ] [L=240 ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:43:57.247] [bank-3    ] [L=251 ] BULLY: ELECTION msg from bank-2 -> reply OK, I take over
+[13:43:57.248] [bank-3    ] [L=252 ] BULLY: ELECTION msg from bank-1 -> reply OK, I take over
+[13:43:57.249] [bank-3    ] [L=252 ] BULLY: starting election
+[13:43:57.251] [bank-3    ] [L=252 ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:46:48.685] [bank-3    ] [L=0   ] RECOVERY: replayed 12 WAL records -> 6 committed txs, 0 in-doubt
+[13:46:48.693] [bank-3    ] [L=0   ] up on http://127.0.0.1:9103 (simulated clock error +2.00s), registered with name service
+[13:46:48.723] [bank-3    ] [L=6   ] BULLY: starting election
+[13:46:48.723] [bank-3    ] [L=6   ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:46:54.754] [bank-3    ] [L=131 ] BERKELEY: offsets vs leader: bank-1=-1.499s, bank-2=-1.487s, bank-3=+0.000s  -> avg -0.995s
+[13:46:53.761] [bank-3    ] [L=132 ] BERKELEY: clock adjusted by -0.995s
+[13:47:03.791] [bank-3    ] [L=216 ] BERKELEY: offsets vs leader: bank-1=-0.006s, bank-2=-0.001s, bank-3=+0.000s  -> avg -0.002s
+[13:47:03.790] [bank-3    ] [L=217 ] BERKELEY: clock adjusted by -0.002s
+[13:47:13.839] [bank-3    ] [L=302 ] BERKELEY: offsets vs leader: bank-1=-0.000s, bank-2=-0.001s, bank-3=+0.000s  -> avg -0.000s
+[13:47:13.841] [bank-3    ] [L=303 ] BERKELEY: clock adjusted by -0.000s
+[13:47:23.907] [bank-3    ] [L=382 ] BERKELEY: offsets vs leader: bank-1=+0.007s, bank-2=-0.005s, bank-3=+0.000s  -> avg +0.001s
+[13:47:23.910] [bank-3    ] [L=383 ] BERKELEY: clock adjusted by +0.001s
+[13:47:33.988] [bank-3    ] [L=468 ] BERKELEY: offsets vs leader: bank-1=+0.000s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.002s
+[13:47:33.991] [bank-3    ] [L=469 ] BERKELEY: clock adjusted by +0.002s
+[13:47:44.038] [bank-3    ] [L=552 ] BERKELEY: offsets vs leader: bank-1=+0.003s, bank-2=-0.007s, bank-3=+0.000s  -> avg -0.001s
+[13:47:44.038] [bank-3    ] [L=553 ] BERKELEY: clock adjusted by -0.001s
+[13:47:54.081] [bank-3    ] [L=630 ] BERKELEY: offsets vs leader: bank-1=+0.001s, bank-2=+0.000s, bank-3=+0.000s  -> avg +0.000s
+[13:47:54.083] [bank-3    ] [L=631 ] BERKELEY: clock adjusted by +0.000s
+[13:48:04.134] [bank-3    ] [L=716 ] BERKELEY: offsets vs leader: bank-1=-0.012s, bank-2=+0.009s, bank-3=+0.000s  -> avg -0.001s
+[13:48:04.135] [bank-3    ] [L=717 ] BERKELEY: clock adjusted by -0.001s
+[13:48:14.175] [bank-3    ] [L=811 ] BERKELEY: offsets vs leader: bank-1=+0.008s, bank-2=-0.009s, bank-3=+0.000s  -> avg -0.000s
+[13:48:14.176] [bank-3    ] [L=812 ] BERKELEY: clock adjusted by -0.000s
+[13:48:24.208] [bank-3    ] [L=905 ] BERKELEY: offsets vs leader: bank-1=-0.008s, bank-2=-0.000s, bank-3=+0.000s  -> avg -0.003s
+[13:48:24.207] [bank-3    ] [L=906 ] BERKELEY: clock adjusted by -0.003s
+[13:48:34.259] [bank-3    ] [L=1000] BERKELEY: offsets vs leader: bank-1=+0.010s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.003s
+[13:48:34.265] [bank-3    ] [L=1001] BERKELEY: clock adjusted by +0.003s
+[13:48:44.302] [bank-3    ] [L=1095] BERKELEY: offsets vs leader: bank-1=-0.010s, bank-2=-0.000s, bank-3=+0.000s  -> avg -0.003s
+[13:48:44.300] [bank-3    ] [L=1096] BERKELEY: clock adjusted by -0.003s
+[13:48:54.369] [bank-3    ] [L=1189] BERKELEY: offsets vs leader: bank-1=+0.009s, bank-2=+0.006s, bank-3=+0.000s  -> avg +0.005s
+[13:48:54.392] [bank-3    ] [L=1190] BERKELEY: clock adjusted by +0.005s
+[13:49:04.449] [bank-3    ] [L=1284] BERKELEY: offsets vs leader: bank-1=-0.009s, bank-2=-0.001s, bank-3=+0.000s  -> avg -0.003s
+[13:49:04.447] [bank-3    ] [L=1285] BERKELEY: clock adjusted by -0.003s
+[13:49:14.546] [bank-3    ] [L=1379] BERKELEY: offsets vs leader: bank-1=+0.011s, bank-2=-0.004s, bank-3=+0.000s  -> avg +0.002s
+[13:49:14.551] [bank-3    ] [L=1380] BERKELEY: clock adjusted by +0.002s
+[13:49:24.596] [bank-3    ] [L=1473] BERKELEY: offsets vs leader: bank-1=+0.000s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.000s
+[13:49:24.598] [bank-3    ] [L=1474] BERKELEY: clock adjusted by +0.000s
+[13:49:34.658] [bank-3    ] [L=1565] BERKELEY: offsets vs leader: bank-1=-0.005s, bank-2=+0.005s, bank-3=+0.000s  -> avg +0.000s
+[13:49:34.662] [bank-3    ] [L=1566] BERKELEY: clock adjusted by +0.000s
+[13:49:44.726] [bank-3    ] [L=1660] BERKELEY: offsets vs leader: bank-1=+0.003s, bank-2=+0.001s, bank-3=+0.000s  -> avg +0.001s
+[13:49:44.730] [bank-3    ] [L=1661] BERKELEY: clock adjusted by +0.001s
+[13:49:54.762] [bank-3    ] [L=1758] BERKELEY: offsets vs leader: bank-1=-0.009s, bank-2=-0.002s, bank-3=+0.000s  -> avg -0.004s
+[13:49:54.760] [bank-3    ] [L=1759] BERKELEY: clock adjusted by -0.004s
+[13:50:04.792] [bank-3    ] [L=1852] BERKELEY: offsets vs leader: bank-1=+0.005s, bank-2=-0.004s, bank-3=+0.000s  -> avg +0.000s
+[13:50:04.793] [bank-3    ] [L=1853] BERKELEY: clock adjusted by +0.000s
+[13:50:14.836] [bank-3    ] [L=1944] BERKELEY: offsets vs leader: bank-1=+0.004s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.004s
+[13:50:14.842] [bank-3    ] [L=1945] BERKELEY: clock adjusted by +0.004s
+[13:50:24.901] [bank-3    ] [L=2034] BERKELEY: offsets vs leader: bank-1=-0.009s, bank-2=+0.004s, bank-3=+0.000s  -> avg -0.002s
+[13:50:24.901] [bank-3    ] [L=2035] BERKELEY: clock adjusted by -0.002s
+[13:50:34.966] [bank-3    ] [L=2120] BERKELEY: offsets vs leader: bank-1=+0.012s, bank-2=-0.005s, bank-3=+0.000s  -> avg +0.002s
+[13:50:34.970] [bank-3    ] [L=2121] BERKELEY: clock adjusted by +0.002s
+[13:50:44.982] [bank-3    ] [L=2201] BERKELEY: offsets vs leader: bank-1=-0.012s, bank-2=-0.007s, bank-3=+0.000s  -> avg -0.006s
+[13:50:44.977] [bank-3    ] [L=2202] BERKELEY: clock adjusted by -0.006s
+[13:50:55.053] [bank-3    ] [L=2296] BERKELEY: offsets vs leader: bank-1=+0.012s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.006s
+[13:50:55.061] [bank-3    ] [L=2297] BERKELEY: clock adjusted by +0.006s
+[13:51:05.098] [bank-3    ] [L=2388] BERKELEY: offsets vs leader: bank-1=-0.005s, bank-2=-0.006s, bank-3=+0.000s  -> avg -0.004s
+[13:51:05.097] [bank-3    ] [L=2389] BERKELEY: clock adjusted by -0.004s
+[13:51:15.152] [bank-3    ] [L=2480] BERKELEY: offsets vs leader: bank-1=+0.003s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.001s
+[13:51:15.154] [bank-3    ] [L=2481] BERKELEY: clock adjusted by +0.001s
+[13:51:25.221] [bank-3    ] [L=2575] BERKELEY: offsets vs leader: bank-1=-0.002s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.001s
+[13:51:25.224] [bank-3    ] [L=2576] BERKELEY: clock adjusted by +0.001s
+[13:51:35.297] [bank-3    ] [L=2669] BERKELEY: offsets vs leader: bank-1=+0.003s, bank-2=-0.007s, bank-3=+0.000s  -> avg -0.001s
+[13:51:35.297] [bank-3    ] [L=2670] BERKELEY: clock adjusted by -0.001s
+[13:51:45.373] [bank-3    ] [L=2764] BERKELEY: offsets vs leader: bank-1=-0.004s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.001s
+[13:51:45.378] [bank-3    ] [L=2765] BERKELEY: clock adjusted by +0.001s
+[13:51:55.427] [bank-3    ] [L=2859] BERKELEY: offsets vs leader: bank-1=-0.001s, bank-2=-0.007s, bank-3=+0.000s  -> avg -0.002s
+[13:51:55.426] [bank-3    ] [L=2860] BERKELEY: clock adjusted by -0.002s
+[13:52:05.441] [bank-3    ] [L=2953] BERKELEY: offsets vs leader: bank-1=-0.007s, bank-2=-0.000s, bank-3=+0.000s  -> avg -0.002s
+[13:52:05.440] [bank-3    ] [L=2954] BERKELEY: clock adjusted by -0.002s
+[13:52:15.468] [bank-3    ] [L=3047] BERKELEY: offsets vs leader: bank-1=+0.007s, bank-2=+0.000s, bank-3=+0.000s  -> avg +0.003s
+[13:52:15.473] [bank-3    ] [L=3048] BERKELEY: clock adjusted by +0.003s
+[13:52:25.524] [bank-3    ] [L=3142] BERKELEY: offsets vs leader: bank-1=-0.007s, bank-2=+0.000s, bank-3=+0.000s  -> avg -0.002s
+[13:52:25.524] [bank-3    ] [L=3143] BERKELEY: clock adjusted by -0.002s
+[13:52:35.566] [bank-3    ] [L=3233] BERKELEY: offsets vs leader: bank-1=+0.011s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.004s
+[13:52:35.571] [bank-3    ] [L=3234] BERKELEY: clock adjusted by +0.004s
+[13:52:45.620] [bank-3    ] [L=3330] BERKELEY: offsets vs leader: bank-1=-0.005s, bank-2=-0.000s, bank-3=+0.000s  -> avg -0.002s
+[13:52:45.620] [bank-3    ] [L=3331] BERKELEY: clock adjusted by -0.002s
+[13:52:55.664] [bank-3    ] [L=3417] BERKELEY: offsets vs leader: bank-1=+0.004s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.001s
+[13:52:55.668] [bank-3    ] [L=3418] BERKELEY: clock adjusted by +0.001s
+[13:53:05.717] [bank-3    ] [L=3511] BERKELEY: offsets vs leader: bank-1=-0.003s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.001s
+[13:53:05.722] [bank-3    ] [L=3512] BERKELEY: clock adjusted by +0.001s
+[13:53:15.813] [bank-3    ] [L=3608] BERKELEY: offsets vs leader: bank-1=+0.004s, bank-2=-0.000s, bank-3=+0.000s  -> avg +0.001s
+[13:53:15.817] [bank-3    ] [L=3609] BERKELEY: clock adjusted by +0.001s
+[13:53:25.866] [bank-3    ] [L=3703] BERKELEY: offsets vs leader: bank-1=-0.004s, bank-2=-0.006s, bank-3=+0.000s  -> avg -0.003s
+[13:53:25.865] [bank-3    ] [L=3704] BERKELEY: clock adjusted by -0.003s
+[13:53:35.930] [bank-3    ] [L=3796] BERKELEY: offsets vs leader: bank-1=+0.002s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.003s
+[13:53:35.936] [bank-3    ] [L=3798] BERKELEY: clock adjusted by +0.003s
+[13:53:45.992] [bank-3    ] [L=3890] BERKELEY: offsets vs leader: bank-1=-0.009s, bank-2=+0.002s, bank-3=+0.000s  -> avg -0.003s
+[13:53:45.992] [bank-3    ] [L=3891] BERKELEY: clock adjusted by -0.003s
+[13:53:56.035] [bank-3    ] [L=3986] BERKELEY: offsets vs leader: bank-1=+0.005s, bank-2=-0.002s, bank-3=+0.000s  -> avg +0.001s
+[13:53:56.038] [bank-3    ] [L=3987] BERKELEY: clock adjusted by +0.001s
+[13:54:06.084] [bank-3    ] [L=4079] BERKELEY: offsets vs leader: bank-1=-0.005s, bank-2=+0.000s, bank-3=+0.000s  -> avg -0.002s
+[13:54:06.085] [bank-3    ] [L=4081] BERKELEY: clock adjusted by -0.002s
+[13:54:16.102] [bank-3    ] [L=4174] BERKELEY: offsets vs leader: bank-1=+0.001s, bank-2=-0.006s, bank-3=+0.000s  -> avg -0.002s
+[13:54:16.101] [bank-3    ] [L=4175] BERKELEY: clock adjusted by -0.002s
+[13:54:26.131] [bank-3    ] [L=4272] BERKELEY: offsets vs leader: bank-1=+0.000s, bank-2=-0.000s, bank-3=+0.000s  -> avg -0.000s
+[13:54:26.134] [bank-3    ] [L=4273] BERKELEY: clock adjusted by -0.000s
+[13:54:36.198] [bank-3    ] [L=4364] BERKELEY: offsets vs leader: bank-1=+0.007s, bank-2=+0.007s, bank-3=+0.000s  -> avg +0.004s
+[13:54:36.205] [bank-3    ] [L=4365] BERKELEY: clock adjusted by +0.004s
+[13:54:46.224] [bank-3    ] [L=4459] BERKELEY: offsets vs leader: bank-1=-0.007s, bank-2=-0.007s, bank-3=+0.000s  -> avg -0.005s
+[13:54:46.221] [bank-3    ] [L=4460] BERKELEY: clock adjusted by -0.005s

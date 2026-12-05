@@ -1,0 +1,122 @@
+[13:43:11.509] [bank-1    ] [L=0   ] up on http://127.0.0.1:9101 (simulated clock error +4.00s), registered with name service
+[13:43:11.522] [bank-1    ] [L=0   ] BULLY: starting election
+[13:43:11.523] [bank-1    ] [L=0   ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:43:13.078] [bank-1    ] [L=5   ] BULLY: COORDINATOR announcement -> leader is bank-2
+[13:43:14.664] [bank-1    ] [L=14  ] BULLY: COORDINATOR announcement -> leader is bank-3
+[13:43:17.726] [bank-1    ] [L=69  ] BERKELEY: clock adjusted by -3.005s
+[13:43:20.083] [bank-1    ] [L=93  ] REQUEST from City-Hospital: 2 x A+
+[13:43:20.086] [bank-1    ] [L=94  ] RA: REQUEST critical section 'blood:A+' (ts=94) -> asking all peers
+[13:43:20.097] [bank-1    ] [L=96  ] RA: all replies received -> ENTER critical section 'blood:A+'
+[13:43:20.112] [bank-1    ] [L=97  ] 2PC [1-a527fa03] PHASE 1: sending PREPARE to ['bank-2', 'bank-3', 'fileserver']
+[13:43:20.118] [bank-1    ] [L=98  ] 2PC PREPARE 1-a527fa03: voting YES (2 x A+ reserved, WAL forced)
+[13:43:20.126] [bank-1    ] [L=98  ] 2PC [1-a527fa03] votes {'bank-1': 'YES', 'fileserver': 'YES', 'bank-2': 'YES', 'bank-3': 'YES'} -> DECISION: COMMIT
+[13:43:20.134] [bank-1    ] [L=100 ] 2PC COMMIT 1-a527fa03: applied; inventory now O-=1 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:20.194] [bank-1    ] [L=101 ] RA: EXIT critical section 'blood:A+' (deferred replies sent)
+[13:43:21.265] [bank-1    ] [L=108 ] REQUEST from City-Hospital: 1 x O-
+[13:43:21.266] [bank-1    ] [L=109 ] RA: REQUEST critical section 'blood:O-' (ts=109) -> asking all peers
+[13:43:21.289] [bank-1    ] [L=113 ] RA: DEFER reply to bank-2 for 'blood:O-' (mine: WANTED ts=109, theirs ts=111)
+[13:43:21.290] [bank-1    ] [L=113 ] RA: all replies received -> ENTER critical section 'blood:O-'
+[13:43:21.294] [bank-1    ] [L=114 ] 2PC [1-ab2537c5] PHASE 1: sending PREPARE to ['bank-2', 'bank-3', 'fileserver']
+[13:43:21.302] [bank-1    ] [L=115 ] 2PC PREPARE 1-ab2537c5: voting YES (1 x O- reserved, WAL forced)
+[13:43:21.328] [bank-1    ] [L=115 ] 2PC [1-ab2537c5] votes {'bank-1': 'YES', 'bank-2': 'YES', 'bank-3': 'YES', 'fileserver': 'YES'} -> DECISION: COMMIT
+[13:43:21.337] [bank-1    ] [L=117 ] 2PC COMMIT 1-ab2537c5: applied; inventory now O-=0 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:21.399] [bank-1    ] [L=118 ] RA: EXIT critical section 'blood:O-' (deferred replies sent)
+[13:43:21.399] [bank-1    ] [L=118 ] RA: sending deferred REPLY to bank-2 for 'blood:O-'
+[13:43:21.419] [bank-1    ] [L=120 ] 2PC PREPARE 2-b5c0b1d2: voting NO (only 0 x O- available)
+[13:43:21.442] [bank-1    ] [L=121 ] 2PC ABORT 2-b5c0b1d2: reservation released
+[13:43:21.588] [bank-1    ] [L=125 ] REQUEST from City-Hospital: 1 x B+
+[13:43:21.589] [bank-1    ] [L=126 ] RA: REQUEST critical section 'blood:B+' (ts=126) -> asking all peers
+[13:43:21.605] [bank-1    ] [L=128 ] RA: all replies received -> ENTER critical section 'blood:B+'
+[13:43:21.608] [bank-1    ] [L=129 ] 2PC [1-cf7d4a9c] PHASE 1: sending PREPARE to ['bank-2', 'bank-3', 'fileserver']
+[13:43:21.615] [bank-1    ] [L=130 ] 2PC PREPARE 1-cf7d4a9c: voting YES (1 x B+ reserved, WAL forced)
+[13:43:21.624] [bank-1    ] [L=130 ] 2PC [1-cf7d4a9c] votes {'bank-2': 'NO:injected fault at bank-2', 'bank-1': 'YES', 'bank-3': 'YES', 'fileserver': 'YES'} -> DECISION: ABORT
+[13:43:21.631] [bank-1    ] [L=132 ] 2PC ABORT 1-cf7d4a9c: reservation released
+[13:43:21.636] [bank-1    ] [L=133 ] RA: EXIT critical section 'blood:B+' (deferred replies sent)
+[13:43:22.752] [bank-1    ] [L=145 ] CONSENSUS [3-44335488] ACCEPT proposal 5 x O-
+[13:43:22.768] [bank-1    ] [L=147 ] CONSENSUS [3-44335488] LEARNED decision; inventory now O-=5 O+=10 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:30.222] [bank-1    ] [L=167 ] HEARTBEAT: bank-3 is DOWN (missed 2 heartbeats)
+[13:43:30.223] [bank-1    ] [L=167 ] leader bank-3 FAILED -> starting election
+[13:43:30.225] [bank-1    ] [L=167 ] BULLY: starting election
+[13:43:30.700] [bank-1    ] [L=171 ] BULLY: COORDINATOR announcement -> leader is bank-2
+[13:43:35.318] [bank-1    ] [L=180 ] REQUEST from City-Hospital: 1 x O+
+[13:43:35.319] [bank-1    ] [L=181 ] RA: REQUEST critical section 'blood:O+' (ts=181) -> asking all peers
+[13:43:36.099] [bank-1    ] [L=188 ] BERKELEY: clock adjusted by -0.001s
+[13:43:37.374] [bank-1    ] [L=192 ] RA: all replies received -> ENTER critical section 'blood:O+'
+[13:43:37.379] [bank-1    ] [L=193 ] 2PC [1-2571d4d0] PHASE 1: sending PREPARE to ['bank-2', 'fileserver']
+[13:43:37.384] [bank-1    ] [L=194 ] 2PC PREPARE 1-2571d4d0: voting YES (1 x O+ reserved, WAL forced)
+[13:43:37.388] [bank-1    ] [L=194 ] 2PC [1-2571d4d0] votes {'bank-1': 'YES', 'bank-2': 'YES', 'fileserver': 'YES'} -> DECISION: COMMIT
+[13:43:37.393] [bank-1    ] [L=196 ] 2PC COMMIT 1-2571d4d0: applied; inventory now O-=5 O+=9 A+=6 A-=3 B+=6 B-=2 AB+=4 AB-=2
+[13:43:37.456] [bank-1    ] [L=197 ] RA: EXIT critical section 'blood:O+' (deferred replies sent)
+[13:43:37.486] [bank-1    ] [L=197 ] fault mode = crash_on_commit
+[13:43:39.587] [bank-1    ] [L=205 ] 2PC PREPARE 2-1d9f4187: voting YES (1 x AB+ reserved, WAL forced)
+[13:43:39.611] [bank-1    ] [L=207 ] FAULT INJECTED: crashing after voting YES, before applying COMMIT
+[13:43:51.074] [bank-1    ] [L=0   ] RECOVERY: replayed 16 WAL records -> 4 committed txs, 1 in-doubt
+[13:43:51.084] [bank-1    ] [L=0   ] up on http://127.0.0.1:9101 (simulated clock error +4.00s), registered with name service
+[13:43:54.146] [bank-1    ] [L=222 ] REPLICATION: caught up 1 missed committed op(s) from peers
+[13:43:54.149] [bank-1    ] [L=222 ] BULLY: starting election
+[13:43:56.166] [bank-1    ] [L=230 ] BULLY: COORDINATOR announcement -> leader is bank-2
+[13:43:58.807] [bank-1    ] [L=241 ] 2PC PREPARE 2-e7cf2333: voting YES (1 x A- reserved, WAL forced)
+[13:43:58.819] [bank-1    ] [L=243 ] 2PC COMMIT 2-e7cf2333: applied; inventory now O-=5 O+=9 A+=6 A-=2 B+=6 B-=2 AB+=3 AB-=2
+[13:43:59.105] [bank-1    ] [L=247 ] BULLY: COORDINATOR announcement -> leader is bank-3
+[13:43:59.215] [bank-1    ] [L=247 ] HEARTBEAT: bank-3 is DOWN (missed 2 heartbeats)
+[13:43:59.216] [bank-1    ] [L=247 ] leader bank-3 FAILED -> starting election
+[13:43:59.217] [bank-1    ] [L=247 ] BULLY: starting election
+[13:43:59.252] [bank-1    ] [L=254 ] BULLY: COORDINATOR announcement -> leader is bank-3
+[13:46:19.127] [bank-1    ] [L=0   ] RECOVERY: replayed 19 WAL records -> 6 committed txs, 0 in-doubt
+[13:46:19.142] [bank-1    ] [L=0   ] up on http://127.0.0.1:9101 (simulated clock error +4.00s), registered with name service
+[13:46:19.146] [bank-1    ] [L=0   ] BULLY: starting election
+[13:46:19.147] [bank-1    ] [L=0   ] BULLY: *** I AM THE LEADER (coordinator) ***
+[13:46:25.147] [bank-1    ] [L=0   ] BERKELEY: offsets vs leader: bank-1=+0.000s  -> avg +0.000s
+[13:46:25.149] [bank-1    ] [L=1   ] BERKELEY: clock adjusted by +0.000s
+[13:46:34.157] [bank-1    ] [L=5   ] BULLY: COORDINATOR announcement -> leader is bank-2
+[13:46:36.656] [bank-1    ] [L=34  ] BERKELEY: clock adjusted by -3.503s
+[13:46:46.689] [bank-1    ] [L=81  ] BERKELEY: clock adjusted by -0.003s
+[13:46:47.219] [bank-1    ] [L=87  ] BULLY: COORDINATOR announcement -> leader is bank-3
+[13:46:53.757] [bank-1    ] [L=134 ] BERKELEY: clock adjusted by +0.503s
+[13:47:03.802] [bank-1    ] [L=219 ] BERKELEY: clock adjusted by +0.004s
+[13:47:13.867] [bank-1    ] [L=305 ] BERKELEY: clock adjusted by -0.000s
+[13:47:23.927] [bank-1    ] [L=385 ] BERKELEY: clock adjusted by -0.006s
+[13:47:33.998] [bank-1    ] [L=471 ] BERKELEY: clock adjusted by +0.002s
+[13:47:44.031] [bank-1    ] [L=555 ] BERKELEY: clock adjusted by -0.004s
+[13:47:54.074] [bank-1    ] [L=633 ] BERKELEY: clock adjusted by -0.001s
+[13:48:04.148] [bank-1    ] [L=719 ] BERKELEY: clock adjusted by +0.011s
+[13:48:14.172] [bank-1    ] [L=814 ] BERKELEY: clock adjusted by -0.008s
+[13:48:24.209] [bank-1    ] [L=908 ] BERKELEY: clock adjusted by +0.005s
+[13:48:34.283] [bank-1    ] [L=1003] BERKELEY: clock adjusted by -0.007s
+[13:48:44.318] [bank-1    ] [L=1098] BERKELEY: clock adjusted by +0.006s
+[13:48:54.411] [bank-1    ] [L=1192] BERKELEY: clock adjusted by -0.004s
+[13:49:04.459] [bank-1    ] [L=1287] BERKELEY: clock adjusted by +0.006s
+[13:49:14.548] [bank-1    ] [L=1382] BERKELEY: clock adjusted by -0.009s
+[13:49:24.595] [bank-1    ] [L=1476] BERKELEY: clock adjusted by -0.000s
+[13:49:34.665] [bank-1    ] [L=1568] BERKELEY: clock adjusted by +0.005s
+[13:49:44.733] [bank-1    ] [L=1663] BERKELEY: clock adjusted by -0.002s
+[13:49:54.773] [bank-1    ] [L=1761] BERKELEY: clock adjusted by +0.005s
+[13:50:04.791] [bank-1    ] [L=1855] BERKELEY: clock adjusted by -0.005s
+[13:50:14.838] [bank-1    ] [L=1947] BERKELEY: clock adjusted by -0.000s
+[13:50:24.914] [bank-1    ] [L=2037] BERKELEY: clock adjusted by +0.008s
+[13:50:34.960] [bank-1    ] [L=2123] BERKELEY: clock adjusted by -0.009s
+[13:50:44.993] [bank-1    ] [L=2204] BERKELEY: clock adjusted by +0.006s
+[13:50:55.052] [bank-1    ] [L=2299] BERKELEY: clock adjusted by -0.006s
+[13:51:05.093] [bank-1    ] [L=2391] BERKELEY: clock adjusted by +0.001s
+[13:51:15.156] [bank-1    ] [L=2483] BERKELEY: clock adjusted by -0.002s
+[13:51:25.244] [bank-1    ] [L=2578] BERKELEY: clock adjusted by +0.004s
+[13:51:35.312] [bank-1    ] [L=2672] BERKELEY: clock adjusted by -0.004s
+[13:51:45.397] [bank-1    ] [L=2767] BERKELEY: clock adjusted by +0.005s
+[13:51:55.422] [bank-1    ] [L=2862] BERKELEY: clock adjusted by -0.002s
+[13:52:05.442] [bank-1    ] [L=2956] BERKELEY: clock adjusted by +0.004s
+[13:52:15.490] [bank-1    ] [L=3050] BERKELEY: clock adjusted by -0.005s
+[13:52:25.528] [bank-1    ] [L=3145] BERKELEY: clock adjusted by +0.005s
+[13:52:35.571] [bank-1    ] [L=3236] BERKELEY: clock adjusted by -0.008s
+[13:52:45.623] [bank-1    ] [L=3333] BERKELEY: clock adjusted by +0.003s
+[13:52:55.663] [bank-1    ] [L=3420] BERKELEY: clock adjusted by -0.003s
+[13:53:05.740] [bank-1    ] [L=3514] BERKELEY: clock adjusted by +0.005s
+[13:53:15.807] [bank-1    ] [L=3611] BERKELEY: clock adjusted by -0.003s
+[13:53:25.863] [bank-1    ] [L=3706] BERKELEY: clock adjusted by +0.001s
+[13:53:35.953] [bank-1    ] [L=3800] BERKELEY: clock adjusted by +0.001s
+[13:53:45.994] [bank-1    ] [L=3893] BERKELEY: clock adjusted by +0.007s
+[13:53:56.044] [bank-1    ] [L=3989] BERKELEY: clock adjusted by -0.004s
+[13:54:06.089] [bank-1    ] [L=4083] BERKELEY: clock adjusted by +0.004s
+[13:54:16.104] [bank-1    ] [L=4177] BERKELEY: clock adjusted by -0.002s
+[13:54:26.146] [bank-1    ] [L=4275] BERKELEY: clock adjusted by -0.000s
+[13:54:36.199] [bank-1    ] [L=4367] BERKELEY: clock adjusted by -0.002s
+[13:54:46.243] [bank-1    ] [L=4462] BERKELEY: clock adjusted by +0.003s
